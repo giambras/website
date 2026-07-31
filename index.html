@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Samuele Giambra</title>
+<meta name="description" content="Samuele Giambra. Economist working on causal inference and experimentation at scale. Senior Economist at Reddit. PhD, Brown University.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --paper: #fafaf7;
+  --ink: #111111;
+  --mute: #66655f;
+  --line: 1px solid var(--ink);
+}
+@media (prefers-color-scheme: dark) {
+  :root { --paper: #111111; --ink: #f2f1ec; --mute: #98968e; }
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { background: var(--paper); }
+body {
+  font-family: "Archivo", sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  -webkit-font-smoothing: antialiased;
+  border: var(--line);
+  border-top: none;
+  min-height: 100vh;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+a { color: inherit; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.mono {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+header { border-bottom: var(--line); }
+h1 {
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: -0.035em;
+  line-height: 0.86;
+  font-size: clamp(56px, 10vw, 140px);
+  padding: clamp(24px, 4vw, 56px) clamp(16px, 3vw, 40px) clamp(20px, 3vw, 40px);
+  word-break: keep-all;
+}
+.strip {
+  border-top: var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 32px;
+  padding: 12px clamp(16px, 3vw, 40px);
+  color: var(--mute);
+}
+
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; border-bottom: var(--line); }
+.cell { padding: clamp(20px, 3vw, 36px) clamp(16px, 3vw, 40px); }
+.cell + .cell { border-left: var(--line); }
+.cell .mono { color: var(--mute); display: block; margin-bottom: 14px; }
+.cell p { font-size: 15px; line-height: 1.65; max-width: 52ch; }
+.cell p + p { margin-top: 12px; }
+
+.label-row { border-bottom: var(--line); padding: 12px clamp(16px, 3vw, 40px); color: var(--mute); }
+
+.paper { border-bottom: var(--line); }
+.paper summary {
+  list-style: none;
+  cursor: pointer;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px 40px;
+  align-items: baseline;
+  padding: clamp(20px, 3vw, 32px) clamp(16px, 3vw, 40px);
+  transition: background 120ms linear, color 120ms linear;
+}
+.paper summary::-webkit-details-marker { display: none; }
+.paper summary:hover, .paper[open] summary { background: var(--ink); color: var(--paper); }
+.paper summary:hover .mono, .paper[open] summary .mono { color: var(--paper); }
+@media (prefers-reduced-motion: reduce) { .paper summary { transition: none; } }
+.ptitle {
+  font-family: "Newsreader", serif;
+  font-weight: 500;
+  font-size: clamp(22px, 3vw, 32px);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+.pmeta { color: var(--mute); text-align: right; }
+.pbody { padding: 0 clamp(16px, 3vw, 40px) clamp(24px, 3vw, 36px); border-top: var(--line); }
+.pbody .authors { padding-top: 20px; font-size: 14px; }
+.pbody .abstract {
+  font-family: "Newsreader", serif;
+  font-size: 17px;
+  line-height: 1.6;
+  max-width: 68ch;
+  margin-top: 14px;
+}
+.pbody .links { margin-top: 18px; }
+.pbody .links a { margin-right: 24px; }
+
+footer { display: grid; grid-template-columns: 1fr 1fr; }
+footer .cell p { font-size: 15px; }
+footer .big-mail {
+  font-size: clamp(16px, 2.2vw, 22px);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  word-break: break-all;
+}
+.colophon {
+  border-top: var(--line);
+  padding: 12px clamp(16px, 3vw, 40px);
+  color: var(--mute);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 32px;
+}
+
+@media (max-width: 720px) {
+  .grid2, footer { grid-template-columns: 1fr; }
+  .cell + .cell { border-left: none; border-top: var(--line); }
+  .paper summary { grid-template-columns: 1fr; }
+  .pmeta { text-align: left; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Samuele<br>Giambra</h1>
+  <div class="strip mono">
+    <span>Economist</span>
+    <span>Causal inference &amp; experimentation</span>
+    <span>New York</span>
+  </div>
+</header>
+
+<section class="grid2" aria-label="About">
+  <div class="cell">
+    <span class="mono">Now</span>
+    <p>Senior Economist at Amazon, on the Private Brands Pricing Science team. I build causal inference and experimentation systems in production: incrementality measurement, A/B testing, and causal machine learning applied to pricing and marketplace decisions.</p>
+  </div>
+  <div class="cell">
+    <span class="mono">Before</span>
+    <p>Amazon Ads and AWS, building models to measure and optimize the impact of marketing and sales strategies. Research at the World Bank and the Rhode Island Innovative Policy Lab.</p>
+    <p>PhD in Economics, Brown University, 2021.</p>
+  </div>
+</section>
+
+<section aria-label="Research">
+  <div class="label-row mono">Research</div>
+
+  <details class="paper">
+    <summary>
+      <span class="ptitle">Political connections and misallocation of procurement contracts: evidence from Ecuador</span>
+      <span class="pmeta mono">J. Dev. Econ. &middot; 2024</span>
+    </summary>
+    <div class="pbody">
+      <p class="authors">with <a href="https://www.felipebrugues.com/">Felipe Brugu&eacute;s</a> and <a href="https://sites.google.com/view/javierbrugues/">Javier Brugu&eacute;s</a></p>
+      <p class="abstract">We use new administrative data from Ecuador to study the welfare effects of the misallocation of procurement contracts caused by political connections. Firms that form links with the bureaucracy through their shareholders experience an increased probability of being awarded a government contract. We develop a novel sufficient statistic to measure the efficiency effects of political connections, allowing for heterogeneity in quality, productivity, and non-constant marginal costs. We estimate political connections create welfare losses ranging from 2 to 6% of the procurement budget.</p>
+      <p class="links mono"><a href="https://www.sciencedirect.com/science/article/abs/pii/S0304387824000452">Journal</a></p>
+    </div>
+  </details>
+
+  <details class="paper">
+    <summary>
+      <span class="ptitle">Self-employment and migration</span>
+      <span class="pmeta mono">World Development &middot; 2021</span>
+    </summary>
+    <div class="pbody">
+      <p class="authors">with David McKenzie</p>
+      <p class="abstract">There is a widespread policy view that a lack of job opportunities at home is a key reason for migration. Using panel surveys from eight countries, we show the self-employed are less likely to migrate than wage workers or the unemployed. We then analyze seven randomized experiments that increased self-employment and find their causal impacts on migration are negative on average, but often small in magnitude.</p>
+      <p class="links mono"><a href="https://drive.google.com/file/d/1UBoZqde3QkF58yus_l3bzlDB6h_8PHac/view">Paper</a></p>
+    </div>
+  </details>
+
+  <details class="paper">
+    <summary>
+      <span class="ptitle">Density and distancing in the COVID-19 pandemic</span>
+      <span class="pmeta mono">Working paper</span>
+    </summary>
+    <div class="pbody">
+      <p class="authors">with Gabriele Borg and Samsun Knight</p>
+      <p class="abstract">We study the evolution of social distancing behaviors across the U.S. and show that the density of individuals in public places has decreased significantly less than overall foot traffic, with a large gap driven by sustained higher relative density in visits to religious places, and in particular by differential drop-off in visits by destination size.</p>
+      <p class="links mono"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3597697">SSRN</a></p>
+    </div>
+  </details>
+</section>
+
+<footer aria-label="Contact">
+  <div class="cell">
+    <span class="mono">Contact</span>
+    <p><a class="big-mail" href="mailto:samuele_giambra@alumni.brown.edu">samuele_giambra@alumni.brown.edu</a></p>
+  </div>
+  <div class="cell">
+    <span class="mono">Documents</span>
+    <p class="mono"><a href="cv.pdf">Curriculum vitae (PDF)</a></p>
+  </div>
+</footer>
+
+<div class="colophon mono">
+  <span>&copy; 2026 Samuele Giambra</span>
+  <span>Set in Archivo, Newsreader &amp; IBM Plex Mono</span>
+</div>
+
+</body>
+</html>
